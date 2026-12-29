@@ -6,6 +6,12 @@
   },
   "updates": [
     {
+      "tag": "2026-12-29",
+      "date": "2026-12-29",
+      "title": "New artwork in Packs V1, V2, V3, V5 and Rich Style",
+      "body": "I reworked 188 props in Packs V1, V2, V3, V5 and Rich Style that showed a real brand, logo or artwork. They have my own designs now, or no logo at all. Same prop names.\n\n**What changed**\n- Gaming Room: new posters, and the cans are now SKRL ENERGY\n- Colors: the 18 posters in skrill_colors_paints and the seven skrill_colors_rug rugs are all new designs\n- Rich Style: new mouse pad, new sticker on the broken laptop, new screens on three of the smart home displays\n- V1, V2 and V3: the bags, perfumes, kitchen and fashion props I reworked have no brand on them anymore. When the logo was sculpted into the model, it's gone from the model too\n- The doll bags in V3 (skrill_rich_luxe_bag_hermes_kelly_doll) are plain bags now, without the face, arms and feet\n\n**About the optional props**\n107 of these props were optional extras from V1, V2 and V3. They came with the files, but I never listed them in the furniture.lua files, so you only saw them if you added them yourself or imported the whole YTYP. You still don't have to use them.\n\n**What to do**\nDownload the new versions from portal.cfx.re, replace the old folders, then restart your server:\n- skrill_by_atr_v2 1.0.2 for V1 and V2\n- skrill_pack_three 1.0.2 for V3\n- skrill_pack_five 1.0.3 for V5\n- skrill_r_richstyle 1.0.2 for Rich Style\n- Subscribers: Skrl_next 1.0.17\n\nYour furniture files keep working, and props you already placed stay where they are."
+    },
+    {
       "tag": "2026-11-25",
       "date": "2026-11-25",
       "title": "Skrl Housing has its own page",
