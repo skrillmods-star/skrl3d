@@ -6,6 +6,13 @@
   },
   "updates": [
     {
+      "tag": "2026-12-30",
+      "date": "2026-12-30",
+      "title": "Daydream is now in the subscription",
+      "ping": "1095375867598880979",
+      "body": "Daydream is now part of the subscription. If you're subscribed, you get the shell at no extra cost in Skrl_next 1.0.18.\n\n**What to do**\nDownload Skrl_next 1.0.18 from portal.cfx.re, replace your old skrl_next folder, then restart your server.\n\nIf you already run skrill_daydream_shell on its own, you can keep it: the copy inside Skrl_next stays off while it's running.\n\nIf you run into any issue, open a ticket in the assistance channel and I'll help you."
+    },
+    {
       "tag": "2026-12-29",
       "date": "2026-12-29",
       "title": "New artwork in Packs V1, V2, V3, V5 and Rich Style",
