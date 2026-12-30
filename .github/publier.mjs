@@ -64,10 +64,12 @@ function decouper(texte) {
 
 function carte(u, url) {
   const [proprio, nom] = depot.split('/');
+  const m = mention(u);
   return {
     username: 'GitHub',
     avatar_url: 'https://avatars.githubusercontent.com/u/9919?s=200&v=4',
-    allowed_mentions: { parse: [] },
+    ...(m.texte ? { content: m.texte } : {}),
+    allowed_mentions: { parse: m.parse, roles: m.roles },
     embeds: [{
       author: { name: proprio, url: 'https://github.com/' + proprio, icon_url: 'https://github.com/' + proprio + '.png' },
       title: ('[' + nom + '] ' + nomRelease(u)).slice(0, 256),
